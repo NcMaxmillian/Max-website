@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local Environment & Server logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Backups & Temporary files
+frames_720p_backup/
+detailed_sections/
+slices/
+test_2k*.jpg
+upscale_2k.py
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel

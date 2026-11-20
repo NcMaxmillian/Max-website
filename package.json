@@ -1,0 +1,20 @@
+{
+  "name": "max-website",
+  "version": "1.0.0",
+  "description": "Nc Maxmillian — Senior Product Engineer & Architect Portfolio with 2K Smooth Canvas Scroll Animation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "canvas",
+    "scroll-animation",
+    "lerp",
+    "glassmorphism",
+    "interactive"
+  ],
+  "author": "Nc Maxmillian",
+  "license": "MIT"
+}
